@@ -1,5 +1,5 @@
 # Versus
-I designed Versus to work as a 1v1 dueling plugin for everyone. With arena creation, kits, and in-depth style customization, Versus aims to simplify the dueling experience and reduce clutter for both players and server owners. To do so, I designed most features to be opt-in, minimizing complexity at the outset by freeing server owners to add features at their leisure. 
+I designed Versus to work as a 1v1 dueling plugin for _everyone_. With arena creation, kits, and in-depth style customization, Versus aims to simplify the dueling experience and reduce clutter for both players and server owners. To do so, I designed most features to be opt-in, minimizing complexity at the outset by enabling server owners to add features at their leisure. Likewise, the plugin avoids loud, intrusive GUI's whenever possible, supplementing that with simple, intuitive command design.
 
 ## Commands:
 ### /arena
