@@ -19,3 +19,13 @@ Versus is a 1v1 dueling plugin for everyone. With arena creation, kits, and in-d
 
 ### /spectate
 * **/spectate <player>** Spectate <player>'s current duel.
+
+## Permissions:
+* **versus.duel** Allow access to /duel.
+* **versus.spectate** Allow access to /spectate.
+* **versus.arena** Allow access to /arena.
+* **versus.arena.create** Allow access to /arena create.
+* **versus.arena.delete** Allow access to /arena delete.
+* **versus.arena.edit** Allow access to /arena edit.
+* **versus.arena.list** Allow access to /arena list.
+* **versus.bypass** Allow players to use any command while dueling.
