@@ -1,36 +1,14 @@
 # Config
+## Music Options
+creative, credits, disc_5, disc_11, disc_13, disc_blocks, disc_cat, disc_chirp, disc_creator,
+disc_creator_music_box, disc_far, disc_mall, disc_mellohi, disc_otherside, disc_pigstep, disc_precipice, disc_relic,
+disc_stal, disc_strad, disc_wait, disc_ward
+WARNING: Certain songs are only available in specific versions!!!
+ 
+## Color Options
+aqua, black, blue, gray, green, lime, orange, purple, red, silver, teal, white, and yellow.
 
- $$$$$$\ $$\   $$\ $$$$$$$$\  $$$$$$\
- \_$$  _|$$$\  $$ |$$  _____|$$  __$$\
-   $$ |  $$$$\ $$ |$$ |      $$ /  $$ |
-   $$ |  $$ $$\$$ |$$$$$\    $$ |  $$ |
-   $$ |  $$ \$$$$ |$$  __|   $$ |  $$ |
-   $$ |  $$ |\$$$ |$$ |      $$ |  $$ |
- $$$$$$\ $$ | \$$ |$$ |       $$$$$$  |
- \______|\__|  \__|\__|       \______/
-
- -----------------------------------------------------------------------------------------------------------------------------
-                                                  | MUSIC OPTIONS: |
- -----------------------------------------------------------------------------------------------------------------------------
- creative, credits, disc_5, disc_11, disc_13, disc_blocks, disc_cat, disc_chirp, disc_creator,
- disc_creator_music_box, disc_far, disc_mall, disc_mellohi, disc_otherside, disc_pigstep, disc_precipice, disc_relic,
- disc_stal, disc_strad, disc_wait, disc_ward
- WARNING: Certain songs are only available in specific versions!!!
- -----------------------------------------------------------------------------------------------------------------------------
-                                                  | COLOR OPTIONS: |
- -----------------------------------------------------------------------------------------------------------------------------
- aqua, black, blue, gray, green, lime, orange, purple, red, silver, teal, white, and yellow.
-
-
-
-
-
-
-  _____  _____  _____  _____  _____  _____  __
- |   __||   __||   | ||   __|| __  ||  _  ||  |
- |  |  ||   __|| | | ||   __||    -||     ||  |__
- |_____||_____||_|___||_____||__|__||__|__||_____|
-
+## General
  Options for general plugin messages.
 messages-general:
    How admin commands and messages will be displayed.
@@ -55,12 +33,7 @@ messages-general:
     no_permission_message: You do not have access to that command.
     only_players_message: Only players can use this command!
 
-
-  ____   _____  _____  __     _  _____  _____
- |    \ |  |  ||   __||  |   |_||   | ||   __|
- |  |  ||  |  ||   __||  |__ | || | | ||  |  |
- |____/ |_____||_____||_____||_||_|___||_____|
-
+## Dueling
  Options for dueling behavior, messages, and timings.
 dueling:
   mechanics:
@@ -168,12 +141,7 @@ dueling:
       &7and &6%player_two%&7.'
 
 
-  _____  _____  _____  _____  _____  _____  _____  _  _____  _____
- | __  ||   __||     ||  |  ||   __||   __||_   _||_||   | ||   __|
- |    -||   __||  |  ||  |  ||   __||__   |  | |  | || | | ||  |  |
- |__|__||_____||__  _||_____||_____||_____|  |_|  |_||_|___||_____|
-                 |__|
-
+## Requesting
  Options for duel requesting chat messages and styling.
 requesting:
   messages:
@@ -195,13 +163,7 @@ requesting:
      The chat message sent to a player after cancelling a queue to duel.
     cancel_request: '&6You''re no longer queueing for a duel.'
 
-
-
-  ____  _____ _____ _____ _____ ____  _____ _____ _____ _____ _____ _____
- |    \|   __|  _  |   __|   | |    \|   __|   | |     |     |   __|   __|
- |  |  |   __|   __|   __| | | |  |  |   __| | | |   --|-   -|   __|__   |
- |____/|_____|__|  |_____|_|___|____/|_____|_|___|_____|_____|_____|_____|
-
+## Dependencies
  (OPTIONAL)
  Options for dependencies and interacting with other plugins or API's.
 dependencies:
