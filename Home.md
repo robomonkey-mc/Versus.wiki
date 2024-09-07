@@ -1,6 +1,13 @@
 # Versus
 I designed Versus to work as a 1v1 dueling plugin for _everyone_. To do so, I designed most features to be opt-in, minimizing complexity at the outset by enabling server owners to add features at their leisure. Likewise, the plugin avoids loud, intrusive GUI's whenever possible, supplementing that with simple, intuitive command design.
 
+## Tutorials
+### Arena Setup:
+**[Video Tutorial](https://www.youtube.com/watch?v=GMRqdYudboM)**
+
+First type /arena create <your_arena>. Clickable text will appear instructing you how to proceed. Follow each prompt to setup the arena. When you setup the arena, you'll initially pick a kit from the set you've added up to this point. If you wish to add another, type /arena savekit <your_kit>. Then you can bind example_kit to your_arena with /arena set kit <your_arena> and the simple GUI that follows. 
+
+
 ## Commands:
 ### /arena
 * **/arena create <arenaname>** Initiates the arena creation process.
